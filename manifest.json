@@ -1,0 +1,18 @@
+{
+  "name": "Willis of the Weir",
+  "short_name": "Willis",
+  "description": "A frog, a magic lantern, and a flooded park at dusk.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#0a0c08",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
